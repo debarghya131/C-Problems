@@ -31,5 +31,4 @@ obj/
 Thumbs.db
 
 # Editor-local files
-.vscode/*
-!.vscode/tasks.json
+.vscode/
