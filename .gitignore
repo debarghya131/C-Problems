@@ -1,0 +1,35 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+
+# Object and library files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Debug and build output
+*.pdb
+*.ilk
+*.dSYM/
+build/
+dist/
+bin/
+obj/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor-local files
+.vscode/*
+!.vscode/tasks.json
